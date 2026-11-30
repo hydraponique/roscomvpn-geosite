@@ -105,3 +105,12 @@ domain:ocsp.digicert.cn
 domain:ocsp.digicert.com
 domain:push.apple.com
 domain:identity.apple.com
+
+# App Store (storefront & CDN binary delivery)
+
+domain:apps.apple.com
+domain:downloaddispatch.itunes.apple.com
+domain:iosapps.itunes.apple.com
+domain:mzstatic.com
+domain:osxapps.itunes.apple.com
+domain:phobos.apple.com
